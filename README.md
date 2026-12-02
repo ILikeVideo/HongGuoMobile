@@ -3,13 +3,13 @@
 <!-- hongguo-platform-navigation:start -->
 | 选择终端 | 描述 | 浏览器／操作系统与安装方式 |
 |---|---|---|
-| [红果Web](https://github.com/ILikeVideo/HongGuoWeb) | 网页版与网页插件，在浏览器中直接观看 | [Chrome](https://ilikevideo.github.io/HongGuoWeb/#chrome) · [Edge](https://ilikevideo.github.io/HongGuoWeb/#edge) · [360 浏览器](https://ilikevideo.github.io/HongGuoWeb/#browser-360) · [QQ 浏览器](https://ilikevideo.github.io/HongGuoWeb/#qq) · [UC 电脑版](https://ilikevideo.github.io/HongGuoWeb/#uc) · [星愿浏览器](https://ilikevideo.github.io/HongGuoWeb/#twinkstar) · [夸克电脑版](https://ilikevideo.github.io/HongGuoWeb/#quark) |
-| [红果PC](https://github.com/ILikeVideo/HongGuoPC) | 电脑安装版，支持 Windows、macOS、Ubuntu | [Windows](https://ilikevideo.github.io/HongGuoPC/#windows) · [macOS · Apple 芯片](https://ilikevideo.github.io/HongGuoPC/#macos) · [macOS · Intel](https://ilikevideo.github.io/HongGuoPC/#macos) · [Ubuntu](https://ilikevideo.github.io/HongGuoPC/#ubuntu) |
-| [红果Mobile](https://github.com/ILikeVideo/HongGuoMobile) | 手机和平板，Android 安装包、iPhone／iPad 主屏幕网页 | [Android](https://ilikevideo.github.io/HongGuoMobile/#android) · [iPhone](https://ilikevideo.github.io/HongGuoMobile/#ios) · [iPad](https://ilikevideo.github.io/HongGuoMobile/#ipados) |
-| [红果TV](https://github.com/ILikeVideo/HongGuoTV) | 电视及电视盒子，支持 Android TV、三星 Tizen、LG webOS | [Android TV](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#android-tv) · [三星 Tizen](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#samsung) · [LG webOS](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#lg) |
+| [红果Web](https://github.com/ILikeVideo/HongGuoWeb) | 网页版与网页插件，在浏览器中直接观看 | [Chrome](https://hongguoweb.curatedlifefinds.com/#chrome) · [Edge](https://hongguoweb.curatedlifefinds.com/#edge) · [360 浏览器](https://hongguoweb.curatedlifefinds.com/#browser-360) · [QQ 浏览器](https://hongguoweb.curatedlifefinds.com/#qq) · [UC 电脑版](https://hongguoweb.curatedlifefinds.com/#uc) · [星愿浏览器](https://hongguoweb.curatedlifefinds.com/#twinkstar) · [夸克电脑版](https://hongguoweb.curatedlifefinds.com/#quark) |
+| [红果PC](https://github.com/ILikeVideo/HongGuoPC) | 电脑安装版，支持 Windows、macOS、Ubuntu | [Windows](https://hongguopc.curatedlifefinds.com/#windows) · [macOS · Apple 芯片](https://hongguopc.curatedlifefinds.com/#macos) · [macOS · Intel](https://hongguopc.curatedlifefinds.com/#macos) · [Ubuntu](https://hongguopc.curatedlifefinds.com/#ubuntu) |
+| [红果Mobile](https://github.com/ILikeVideo/HongGuoMobile) | 手机和平板，Android 安装包、iPhone／iPad 主屏幕网页 | [Android](https://hongguomobile.curatedlifefinds.com/#android) · [iPhone](https://hongguomobile.curatedlifefinds.com/#ios) · [iPad](https://hongguomobile.curatedlifefinds.com/#ipados) |
+| [红果TV](https://github.com/ILikeVideo/HongGuoTV) | 电视及电视盒子，支持 Android TV、三星 Tizen、LG webOS | [Android TV](https://hongguotv.curatedlifefinds.com/#android-tv) · [三星 Tizen](https://hongguotv.curatedlifefinds.com/#samsung) · [LG webOS](https://hongguotv.curatedlifefinds.com/#lg) |
 <!-- hongguo-platform-navigation:end -->
 
-**[产品介绍与安装教程](https://ilikevideo.github.io/HongGuoMobile/)** · **[打开手机网页版](https://hongguo-mobile-client.pages.dev/app/)** · [版本下载](https://github.com/ILikeVideo/HongGuoMobile/releases)
+**[产品介绍与安装教程](https://hongguomobile.curatedlifefinds.com/)** · **[打开手机网页版](https://hongguo-mobile-client.pages.dev/app/)** · [版本下载](https://github.com/ILikeVideo/HongGuoMobile/releases)
 
 Android 下载安装，iPhone 和 iPad 添加到主屏幕。触控浏览、轻松选集，在手机上继续喜欢的故事。
 
@@ -19,9 +19,9 @@ Android 0.1.49 测试版 · iOS 网页安装。请按操作系统选择安装包
 
 | 操作系统 | 安装方式与教程 |
 |---|---|
-| Android | [Android 8.0 及以上 · APK](https://ilikevideo.github.io/HongGuoMobile/#android) |
-| iPhone | [Safari · 主屏幕网页](https://ilikevideo.github.io/HongGuoMobile/#ios) |
-| iPad | [Safari · 主屏幕网页](https://ilikevideo.github.io/HongGuoMobile/#ipados) |
+| Android | [Android 8.0 及以上 · APK](https://hongguomobile.curatedlifefinds.com/#android) |
+| iPhone | [Safari · 主屏幕网页](https://hongguomobile.curatedlifefinds.com/#ios) |
+| iPad | [Safari · 主屏幕网页](https://hongguomobile.curatedlifefinds.com/#ipados) |
 
 <a id="android"></a>
 ### Android
