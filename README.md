@@ -1,12 +1,12 @@
 # 红果移动版
 
 <!-- hongguo-platform-navigation:start -->
-| 选择终端 | 操作系统与安装方式 |
+| 选择终端 | 浏览器／操作系统与安装方式 |
 |---|---|
-| [红果WEB](https://github.com/ILikeVideo/HongGuoWeb) | [Windows](https://ilikevideo.github.io/HongGuoWeb/#windows) · [macOS](https://ilikevideo.github.io/HongGuoWeb/#macos) · [Ubuntu / Linux](https://ilikevideo.github.io/HongGuoWeb/#ubuntu) · [Chrome / Edge](https://ilikevideo.github.io/HongGuoWeb/#browsers) |
+| [红果WEB](https://github.com/ILikeVideo/HongGuoWeb) | [Chrome](https://ilikevideo.github.io/HongGuoWeb/#chrome) · [Edge](https://ilikevideo.github.io/HongGuoWeb/#edge) · [360 浏览器](https://ilikevideo.github.io/HongGuoWeb/#browser-360) · [QQ 浏览器](https://ilikevideo.github.io/HongGuoWeb/#qq) · [UC 电脑版](https://ilikevideo.github.io/HongGuoWeb/#uc) · [星愿浏览器](https://ilikevideo.github.io/HongGuoWeb/#twinkstar) |
 | [红果PC](https://github.com/ILikeVideo/HongGuoPC) | [Windows](https://ilikevideo.github.io/HongGuoPC/#windows) · [macOS · Apple 芯片](https://ilikevideo.github.io/HongGuoPC/#macos) · [macOS · Intel](https://ilikevideo.github.io/HongGuoPC/#macos) · [Ubuntu](https://ilikevideo.github.io/HongGuoPC/#ubuntu) |
-| [红果移动版](https://github.com/ILikeVideo/HongGuoMobile) | [Android](https://ilikevideo.github.io/HongGuoMobile/#android) · [iPhone](https://ilikevideo.github.io/HongGuoMobile/#ios) · [iPad](https://ilikevideo.github.io/HongGuoMobile/#ipados) · [鸿蒙](https://ilikevideo.github.io/HongGuoMobile/#harmony) |
-| [红果TV](https://github.com/ILikeVideo/HongGuoTV) | [Android TV](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#android-tv) · [三星 Tizen](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#samsung) · [LG webOS](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#lg) · [Apple TV · 投屏](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#apple-tv) |
+| [红果移动版](https://github.com/ILikeVideo/HongGuoMobile) | [Android](https://ilikevideo.github.io/HongGuoMobile/#android) · [iPhone](https://ilikevideo.github.io/HongGuoMobile/#ios) · [iPad](https://ilikevideo.github.io/HongGuoMobile/#ipados) |
+| [红果TV](https://github.com/ILikeVideo/HongGuoTV) | [Android TV](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#android-tv) · [三星 Tizen](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#samsung) · [LG webOS](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#lg) |
 <!-- hongguo-platform-navigation:end -->
 
 **[产品介绍与安装教程](https://ilikevideo.github.io/HongGuoMobile/)** · **[打开手机网页版](https://hongguo-mobile-client.pages.dev/app/)** · [版本下载](https://github.com/ILikeVideo/HongGuoMobile/releases)
@@ -22,7 +22,6 @@ Android 0.1.49 测试版 · iOS 网页安装。请按操作系统选择安装包
 | Android | [Android 8.0 及以上 · APK](https://ilikevideo.github.io/HongGuoMobile/#android) |
 | iPhone | [Safari · 主屏幕网页](https://ilikevideo.github.io/HongGuoMobile/#ios) |
 | iPad | [Safari · 主屏幕网页](https://ilikevideo.github.io/HongGuoMobile/#ipados) |
-| 鸿蒙 HarmonyOS | [按实际系统选择](https://ilikevideo.github.io/HongGuoMobile/#harmony) |
 
 <a id="android"></a>
 ### Android
@@ -59,15 +58,6 @@ Android 0.1.49 测试版 · iOS 网页安装。请按操作系统选择安装包
 [下载安装包](https://github.com/ILikeVideo/HongGuoMobile/releases/download/v0.1.49-beta/hongguo-mobile-0.1.49-ios.mobileconfig)
 
 与 iPhone 共用网页安装入口，不需要安装 APK。
-
-<a id="harmony"></a>
-### 鸿蒙 HarmonyOS
-
-1. 如果设备仍支持安装 Android APK，可使用上方 Android 安装包。
-2. 不支持 APK 的鸿蒙设备，请在系统浏览器打开手机网页版。
-3. 按浏览器提供的“添加到桌面”或收藏功能保存入口。
-
-HarmonyOS NEXT 的原生 HAP 需独立开发者签名，不能把 Android APK 当成 HAP。
 
 ## 日常使用
 
