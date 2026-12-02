@@ -1,0 +1,19 @@
+{
+  "repository": "ILikeVideo/HongGuoMobile",
+  "packages": [
+    {
+      "fileName": "hongguo-mobile-0.1.49-android.apk",
+      "platform": "android",
+      "arch": "universal",
+      "bytes": 11954303,
+      "sha256": "d14a1e33867b85ad4a92819ced1572a3d94196dd2aec1319219a54b4ae015635"
+    },
+    {
+      "fileName": "hongguo-mobile-0.1.49-ios.mobileconfig",
+      "platform": "ios-web",
+      "arch": "universal",
+      "bytes": 201419,
+      "sha256": "18a0b89e58106ddc0ceadfbe8d9ef86de8b4c211d18fce9c19e3d53436651cfe"
+    }
+  ]
+}
