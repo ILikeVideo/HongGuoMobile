@@ -5,7 +5,7 @@
 |---|---|---|
 | [红果Web](https://github.com/ILikeVideo/HongGuoWeb) | 网页版与网页插件，在浏览器中直接观看 | [Chrome](https://hongguoweb.curatedlifefinds.com/#chrome) · [Edge](https://hongguoweb.curatedlifefinds.com/#edge) · [360 浏览器](https://hongguoweb.curatedlifefinds.com/#browser-360) · [QQ 浏览器](https://hongguoweb.curatedlifefinds.com/#qq) · [UC 电脑版](https://hongguoweb.curatedlifefinds.com/#uc) · [星愿浏览器](https://hongguoweb.curatedlifefinds.com/#twinkstar) · [夸克电脑版](https://hongguoweb.curatedlifefinds.com/#quark) |
 | [红果PC](https://github.com/ILikeVideo/HongGuoPC) | 电脑安装版，支持 Windows、macOS、Ubuntu | [Windows](https://hongguopc.curatedlifefinds.com/#windows) · [macOS · Apple 芯片](https://hongguopc.curatedlifefinds.com/#macos) · [macOS · Intel](https://hongguopc.curatedlifefinds.com/#macos) · [Ubuntu](https://hongguopc.curatedlifefinds.com/#ubuntu) |
-| [红果Mobile](https://github.com/ILikeVideo/HongGuoMobile) | 手机和平板，Android 安装包、iPhone／iPad 主屏幕网页 | [Android](https://hongguomobile.curatedlifefinds.com/#android) · [iPhone](https://hongguomobile.curatedlifefinds.com/#ios) · [iPad](https://hongguomobile.curatedlifefinds.com/#ipados) |
+| [红果Mobile](https://github.com/ILikeVideo/HongGuoMobile) | 手机和平板，支持 Android 安装、iOS 主屏幕和浏览器直接观看 | [Android](https://hongguomobile.curatedlifefinds.com/#android) · [iPhone](https://hongguomobile.curatedlifefinds.com/#ios) · [iPad](https://hongguomobile.curatedlifefinds.com/#ipados) · [网页版](https://hongguo-mobile-client.pages.dev/app/) |
 | [红果TV](https://github.com/ILikeVideo/HongGuoTV) | 电视及电视盒子，支持 Android TV、三星 Tizen、LG webOS | [Android TV](https://hongguotv.curatedlifefinds.com/#android-tv) · [三星 Tizen](https://hongguotv.curatedlifefinds.com/#samsung) · [LG webOS](https://hongguotv.curatedlifefinds.com/#lg) |
 <!-- hongguo-platform-navigation:end -->
 
@@ -19,6 +19,7 @@ Android 0.1.49 测试版 · iOS 网页安装。请按操作系统选择安装包
 
 | 操作系统 | 安装方式与教程 |
 |---|---|
+| 网页版 | [直接进入手机网页版](https://hongguo-mobile-client.pages.dev/app/) |
 | Android | [Android 8.0 及以上 · APK](https://hongguomobile.curatedlifefinds.com/#android) |
 | iPhone | [Safari · 主屏幕网页](https://hongguomobile.curatedlifefinds.com/#ios) |
 | iPad | [Safari · 主屏幕网页](https://hongguomobile.curatedlifefinds.com/#ipados) |
