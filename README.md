@@ -32,7 +32,7 @@ Android 下载安装，iPhone 和 iPad 添加到主屏幕。触控浏览、轻�
 
 
 
-Android 0.1.49 测试版 · iOS 网页安装。请按操作系统选择安装包，不要下载 GitHub 的 Source code 作为安装程序。
+Android 0.1.60 正式版 · iOS 网页安装。请按操作系统选择安装包，不要下载 GitHub 的 Source code 作为安装程序。
 
 
 
@@ -65,7 +65,7 @@ Android 0.1.49 测试版 · iOS 网页安装。请按操作系统选择安装包
 
 
 
-[下载安装包](https://github.com/ILikeVideo/HongGuoMobile/releases/download/v0.1.49-beta/hongguo-mobile-0.1.49-android.apk)
+[下载安装包](https://github.com/ILikeVideo/HongGuoMobile/releases/download/v0.1.60/hongguo-mobile-0.1.60-android.apk)
 
 
 

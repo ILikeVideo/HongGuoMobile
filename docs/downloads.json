@@ -2,11 +2,14 @@
   "repository": "ILikeVideo/HongGuoMobile",
   "packages": [
     {
-      "fileName": "hongguo-mobile-0.1.49-android.apk",
+      "fileName": "hongguo-mobile-0.1.60-android.apk",
       "platform": "android",
       "arch": "universal",
-      "bytes": 11954303,
-      "sha256": "d14a1e33867b85ad4a92819ced1572a3d94196dd2aec1319219a54b4ae015635"
+      "version": "0.1.60",
+      "channel": "stable",
+      "bytes": 12051895,
+      "sha256": "e3e52e6a6decadfe1b39b3e939422190364566b4806ed66f0080a407634bc670",
+      "url": "https://github.com/ILikeVideo/HongGuoMobile/releases/download/v0.1.60/hongguo-mobile-0.1.60-android.apk"
     },
     {
       "fileName": "hongguo-mobile-0.1.49-ios.mobileconfig",
